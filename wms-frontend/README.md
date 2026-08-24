@@ -1,6 +1,6 @@
 # wms-frontend
 
-WMS 進貨單查詢看板 —— 用來測試後端 `WebApplication_TEST1` API 的 React 前端練習專案。
+WMS 進貨單查詢看板 —— 用來測試後端 `MiniAPI` API 的 React 前端練習專案。
 
 輸入進貨單號,呼叫後端 API,把單頭與商品明細顯示在畫面上。
 
